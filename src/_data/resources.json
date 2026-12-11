@@ -1785,6 +1785,12 @@
 			"url": "https://www.pdf-accessible.com/en/"
 		},
 		{
+			"title": "Accessible PDF checker",
+			"description": "A free checker that runs in your browser, so the PDF is never uploaded. It checks whether a PDF is tagged for screen readers, has image descriptions, a title and a language, real text rather than pictures of text, a readable body text size, and its reading age.",
+			"additional": "kunu labs",
+			"url": "https://kunulabs.com/tools/accessible-pdf-checker/"
+		},
+		{
 			"title": "Create and verify PDF accessibility (Acrobat Pro)",
 			"description": "Acrobat tools make it easy to create accessible PDFs and check the accessibility of existing PDFs. You can create PDFs to meet common accessibility standards, such as Web Content Accessibility Guidelines (WCAG) 2.0 and PDF/UA (Universal Access, or ISO 14289).",
 			"additional": "Adobe",
